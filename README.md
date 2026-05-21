@@ -18,6 +18,7 @@ Competing in the NCL Spring 2026 CTF was my first real competition experience, a
 
 ## Highlights & Scouting Reports
 Individual game - https://drive.google.com/file/d/1KH7NisIExFE0rYPxrEJy50mcmt4h8fuo/view?usp=sharing
+
 Team Game - https://drive.google.com/file/d/1zQ8HkVYCqraBV8mv42tt_DZkqn1YuByZ/view?usp=sharing
 
 ## Certifications
